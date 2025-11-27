@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Politique de confidentialité – SmartCamTranslate</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background: #020617;
+      color: #e5e7eb;
+    }
+    header, main, footer {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+    header {
+      padding-top: 32px;
+      padding-bottom: 8px;
+    }
+    h1, h2, h3 {
+      color: #f9fafb;
+    }
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 0.25rem;
+    }
+    h2 {
+      font-size: 1.3rem;
+      margin-top: 1.8rem;
+    }
+    h3 {
+      font-size: 1.05rem;
+      margin-top: 1.2rem;
+    }
+    a {
+      color: #38bdf8;
+    }
+    .card {
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-top: 16px;
+      box-shadow: 0 18px 45px rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(148, 163, 184, 0.4);
+    }
+    ul {
+      padding-left: 1.2rem;
+    }
+    footer {
+      font-size: 0.85rem;
+      color: #9ca3af;
+      padding-bottom: 32px;
+    }
+    @media (prefers-color-scheme: light) {
+      body { background: #f9fafb; color: #111827; }
+      .card { background: white; box-shadow: 0 10px 30px rgba(15,23,42,0.12); }
+      h1, h2, h3 { color: #0f172a; }
+      footer { color: #6b7280; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Politique de confidentialité</h1>
+  <p><strong>Application&nbsp;:</strong> SmartCamTranslate</p>
+  <!-- Remplace par ton nom ou nom de structure -->
+  <p><strong>Éditeur&nbsp;:</strong> <span>Développeur indépendant</span></p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>1. Introduction</h2>
+    <p>
+      La présente politique de confidentialité explique comment l’application
+      <strong>SmartCamTranslate</strong> traite les données de l’utilisateur.
+    </p>
+    <p>
+      SmartCamTranslate est une application mobile qui permet de
+      scanner du texte avec l’appareil photo et de le traduire dans plusieurs langues
+      (notamment français, anglais, néerlandais, allemand et arabe), à l’aide
+      principalement de traitements <strong>localisés sur l’appareil</strong>.
+    </p>
+    <p>
+      L’application est destinée à un public général et <strong>ne collecte pas de données
+      personnelles destinées à identifier directement l’utilisateur</strong> (nom, e-mail, etc.).
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>2. Responsable du traitement</h2>
+    <!-- À adapter si tu préfères une autre mention -->
+    <p>
+      Le responsable du traitement des données au sens de la réglementation applicable
+      est le développeur de l’application SmartCamTranslate.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>3. Données traitées par l’application</h2>
+
+    <h3>3.1. Données de caméra (image)</h3>
+    <p>
+      Lorsque vous utilisez la fonction de capture, l’application accède à la caméra
+      de votre appareil afin de :
+    </p>
+    <ul>
+      <li>Prévisualiser l’image (flux vidéo en temps réel).</li>
+      <li>Capturer une image fixe pour l’analyser via la reconnaissance de texte (OCR).</li>
+    </ul>
+    <p>
+      L’analyse du texte (OCR) est réalisée localement sur l’appareil à l’aide de
+      bibliothèques fournies par <strong>Google ML Kit</strong>. Les images ne sont ni
+      envoyées à un serveur du développeur, ni stockées de manière permanente par l’application.
+    </p>
+
+    <h3>3.2. Texte détecté et texte traduit</h3>
+    <p>
+      Le texte détecté (OCR) ainsi que le texte traduit sont affichés à l’écran
+      et peuvent être :
+    </p>
+    <ul>
+      <li>copiés dans le presse-papiers de l’appareil&nbsp;;</li>
+      <li>partagés via d’autres applications (par exemple e-mail, messagerie, etc.).</li>
+    </ul>
+    <p>
+      Ces contenus restent sous votre contrôle. L’application ne transmet pas ces
+      textes à un serveur propre au développeur et ne conserve pas d’historique
+      sur un serveur distant.
+    </p>
+
+    <h3>3.3. Données de traduction (ML Kit)</h3>
+    <p>
+      La traduction est réalisée principalement à l’aide des modèles de
+      <strong>Google ML Kit Translation</strong>, qui fonctionnent directement
+      sur l’appareil (on-device). Lors de la première utilisation d’une langue,
+      un modèle de traduction peut être téléchargé sur l’appareil depuis les
+      serveurs de Google, sous réserve de connexion Internet.
+    </p>
+    <p>
+      Ce téléchargement de modèle est géré par Google et est soumis aux
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+        règles de confidentialité de Google
+      </a>.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>4. Permissions utilisées</h2>
+
+    <h3>4.1. Caméra</h3>
+    <p>
+      <code>android.permission.CAMERA</code><br />
+      Cette permission est utilisée exclusivement pour afficher le flux vidéo
+      et capturer des images en vue de la reconnaissance de texte (OCR).
+    </p>
+
+    <h3>4.2. Microphone (si activé pour la voix)</h3>
+    <p>
+      <code>android.permission.RECORD_AUDIO</code><br />
+      Si la fonction d’enregistrement audio ou de lecture vocale IA (TTS) est activée,
+      l’application peut accéder au microphone pour analyser ou prononcer du texte.
+      Le signal audio est traité localement sur l’appareil et n’est pas envoyé
+      à un serveur du développeur.
+    </p>
+
+    <h3>4.3. Accès Internet</h3>
+    <p>
+      <code>android.permission.INTERNET</code><br />
+      Utilisé pour :
+    </p>
+    <ul>
+      <li>télécharger les modèles de traduction de Google ML Kit (une fois par langue) ;</li>
+      <li>les services standards de la plateforme Android / Google Play (mises à jour, crash reporting anonyme, etc.).</li>
+    </ul>
+    <p>
+      L’application ne met pas en place de système d’authentification ni de compte
+      en ligne propre.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>5. Traitement et partage des données</h2>
+    <p>
+      Le développeur de SmartCamTranslate ne collecte ni ne vend de données
+      personnelles à des tiers.
+    </p>
+    <p>Des données techniques peuvent néanmoins être traitées par&nbsp;:</p>
+    <ul>
+      <li>
+        <strong>Google</strong> (Google Play, Google ML Kit, bibliothèques Android),
+        conformément à leurs politiques.
+      </li>
+      <li>
+        Les autres applications avec lesquelles vous choisissez explicitement de
+        partager du texte (via le menu de partage Android).
+      </li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>6. Durée de conservation</h2>
+    <p>
+      L’application ne conserve pas de journal centralisé des textes scannés ou traduits.
+      Les données restent sur votre appareil et disparaissent lorsque vous effacez
+      manuellement le texte, désinstallez l’application ou réinitialisez votre appareil.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>7. Sécurité</h2>
+    <p>
+      SmartCamTranslate s’appuie sur l’infrastructure de sécurité d’Android et
+      des bibliothèques Google (ML Kit, etc.). Aucune transmission volontaire
+      de données sensibles à des serveurs tiers n’est effectuée par le développeur,
+      en dehors des téléchargements de modèles gérés par Google.
+    </p>
+    <p>
+      Comme pour toute application mobile, l’utilisateur doit veiller à :
+    </p>
+    <ul>
+      <li>garder son appareil à jour ;</li>
+      <li>ne pas partager des captures d’écran ou du texte contenant des informations sensibles.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>8. Enfants et mineurs</h2>
+    <p>
+      SmartCamTranslate n’est pas spécifiquement destinée aux enfants de moins de 13 ans,
+      même si elle peut techniquement être utilisée par tout public pour de la traduction.
+    </p>
+    <p>
+      L’application ne collecte pas sciemment de données personnelles concernant
+      des enfants. Si vous êtes parent ou tuteur et pensez que votre enfant a
+      transmis des données personnelles via l’application, vous pouvez contacter
+      le développeur pour demander des informations supplémentaires.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>9. Vos droits</h2>
+    <p>
+      Dans la mesure où l’application ne collecte pas de données personnelles
+      identifiables côté serveur, la plupart des données restent sous votre
+      contrôle sur l’appareil lui-même.
+    </p>
+    <p>
+      Vous pouvez à tout moment :
+    </p>
+    <ul>
+      <li>désinstaller l’application&nbsp;;</li>
+      <li>révoquer l’accès à la caméra et au micro dans les paramètres Android&nbsp;;</li>
+      <li>effacer les données de l’application dans les paramètres de votre appareil.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>10. Modifications de cette politique</h2>
+    <p>
+      Cette politique de confidentialité peut être mise à jour pour refléter
+      l’évolution de l’application (ajout de nouvelles fonctionnalités, services
+      de traduction en ligne supplémentaires, etc.).
+    </p>
+    <p>
+      La date de dernière mise à jour sera indiquée ci-dessous. L’utilisation
+      continue de l’application après la mise à jour vaut acceptation de la
+      nouvelle politique.
+    </p>
+    <p><strong>Dernière mise à jour&nbsp;:</strong> 22 novembre 2025</p>
+  </section>
+
+  <section class="card">
+    <h2>11. Contact</h2>
+    <p>
+      Pour toute question relative à cette politique de confidentialité ou au
+      traitement de vos données dans l’application SmartCamTranslate, vous pouvez
+      contacter le développeur à l’adresse suivante&nbsp;:
+    </p>
+    <p>
+      <strong>E-mail&nbsp;:</strong> <em>votre-email@exemple.com</em>
+      <!-- Remplace par ton vrai email de contact -->
+    </p>
+  </section>
+</main>
+
+<footer>
+  <p>
+    Ceci est un modèle générique de politique de confidentialité fourni à titre
+    d’exemple. Il ne constitue pas un conseil juridique. Pour une conformité
+    complète avec le RGPD ou d’autres réglementations, vous pouvez consulter un
+    professionnel du droit.
+  </p>
+</footer>
+</body>
+</html>
